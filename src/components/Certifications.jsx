@@ -6,7 +6,7 @@ import Reveal from "./Reveal.jsx";
 export default function Certifications() {
   return (
     <Section id="certifications" number="07" title="Certifications">
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {certifications.map((c, i) => (
           <Reveal key={c.title} delay={i * 80} as="article">
             <div className="h-full rounded-lg border border-line bg-panel p-6">

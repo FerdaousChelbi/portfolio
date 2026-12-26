@@ -45,27 +45,47 @@ export const about = {
 };
 
 export const skills = [
-  { category: "Programming", items: ["Python", "JavaScript", "Java", "C", "C++", "MATLAB"] },
-  { category: "Web & Development", items: ["HTML", "CSS", "React", "Flask", "Streamlit"] },
+  { category: "Programming", items: ["Python", "Java", "C", "C++", "JavaScript"] },
   {
-    category: "Data & AI",
+    category: "AI & Machine Learning",
     items: [
-      "Machine Learning", "Deep Learning", "LSTM", "NLP", "LLM (Groq API)",
-      "Predictive Maintenance", "Anomaly Detection", "Regression", "Classification",
-      "Data Processing", "Data Analysis",
+      "Machine Learning", "Deep Learning", "LSTM", "NLP", "LLM",
+      "Generative AI", "Agentic AI", "Predictive Maintenance",
     ],
   },
-  { category: "Libraries", items: ["Pandas", "NumPy", "XGBoost"] },
   {
-    category: "Databases & Tools",
-    items: ["MySQL", "SQLite", "Git/GitHub", "Docker", "VirtualBox", "CATIA", "KiCad"],
+    category: "Data Science & BI",
+    items: [
+      "Pandas", "NumPy", "XGBoost", "Scikit-learn", "Data Analysis",
+      "Power BI", "Power Query", "DAX",
+    ],
   },
+  { category: "Web Development", items: ["HTML", "CSS", "React", "Flask", "Streamlit"] },
+  { category: "Databases", items: ["MySQL", "SQLite"] },
+  { category: "DevOps & Automation", items: ["Docker", "Jenkins", "n8n"] },
+  { category: "Tools", items: ["Git/GitHub", "VirtualBox"] },
   { category: "Methodologies", items: ["Agile", "Scrum"] },
 ];
 
 export const projects = [
   {
-    number: "01",
+    period: "July – August 2026",
+    context: "SAGEMCOM Tunisie internship",
+    title: "Gateway Card Test Automation and Validation",
+    description:
+      "Web application that automates the test and metrological validation of optical GPON and XGS-PON network cards, replacing a manual chain of Telnet commands, optical measurements and spreadsheet entries.",
+    work: [
+      "Persistent Telnet session to the Gateway card: automatic technology detection and DDMI readings",
+      "Import and merge of factory calibration logs, card by card",
+      "TX/RX optical power measurements driven through FiberChekPRO and a VIAVI MP-60, with RX offset handling",
+      "Dashboard with real-time progress, operator traceability, CSV history and Excel export",
+      "LLM assistant (Groq) turning French questions into read-only SQL queries",
+    ],
+    tech: ["Python", "Flask", "SQLite", "Groq API (LLM)", "HTML/CSS"],
+    github: "",
+    demo: "",
+  },
+  {
     period: "2026",
     title: "EduChat AI — Intelligent Educational Chatbot",
     description:
@@ -79,7 +99,6 @@ export const projects = [
     demo: "", // add a real demo URL to show the Demo button
   },
   {
-    number: "02",
     period: "2025 – 2026",
     title: "Intelligent Energy Management and Optimization System for a Low-Power CubeSat",
     description:
@@ -96,19 +115,33 @@ export const projects = [
     demo: "",
   },
   {
-    number: "03",
+    period: "June – July 2025",
+    context: "SATE DRÄXLMAIER internship",
+    title: "Electrical Test Analysis and Optimization Dashboard",
+    description:
+      "Python dashboard analyzing industrial electrical test data from automotive wiring harness testing, to find the position combinations responsible for long test times or frequent failures.",
+    work: [
+      "Cleaning and aggregation of raw Excel test data (total test time, number of tests)",
+      "Separate analysis of continuity and detection tests",
+      "Interactive Streamlit dashboard with top-5 rankings by test time and by number of tests",
+      "Migration to Power BI proposed to comply with the company's IT policy",
+    ],
+    tech: ["Python", "Pandas", "Streamlit", "Matplotlib", "Seaborn"],
+    github: "",
+    demo: "",
+  },
+  {
     period: "2024 – 2025",
     title: "AI-Based Predictive Maintenance",
     description:
-      "Hybrid supervised and unsupervised system for fault detection and predictive maintenance, built on industrial sensor data (10,000 readings from a milling machine, public Kaggle dataset).",
+      "Fault detection and predictive maintenance system built on industrial sensor data (10,000 readings from a milling machine, public Kaggle dataset).",
     work: [
-      "Data exploration, encoding and PCA dimensionality reduction",
-      "Class balancing with SMOTE to detect rare failures",
-      "Random Forest classifier reaching an F1-score of 0.96 on the failure class",
-      "Isolation Forest for anomaly detection",
-      "Evaluation with precision, recall, F1-score and AUC-ROC",
+      "Analysis of sensor data to identify the factors associated with machine failures",
+      "Training and comparison of several models: Random Forest, SVM, XGBoost and ANN",
+      "Random Forest selected for failure detection, with an F1-score of 0.96 on the failure class",
+      "Class balancing with SMOTE and PCA, plus Isolation Forest for anomaly detection",
     ],
-    tech: ["Python", "Machine Learning", "Random Forest", "Isolation Forest", "Pandas", "NumPy"],
+    tech: ["Python", "Pandas", "Scikit-learn", "XGBoost", "Machine Learning"],
     github: "",
     demo: "",
   },
@@ -170,6 +203,12 @@ export const education = [
 ];
 
 export const certifications = [
+  {
+    issuer: "IBM SkillsBuild",
+    title: "AI Fundamentals: Foundations for Understanding AI",
+    date: "November 2026",
+    url: "", // add a verification / Credly link if you have one
+  },
   {
     issuer: "NVIDIA",
     title: "Applications of AI for Predictive Maintenance",
