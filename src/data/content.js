@@ -87,6 +87,33 @@ export const projects = [
   },
   {
     period: "2026",
+    title: "MedEvidence AI – Medical AI Assistant",
+    description:
+      "A multi-agent medical research assistant that searches a private knowledge base and the scientific literature (PubMed, Europe PMC), then checks each claim against its sources before returning a structured, cited answer.",
+    work: [
+      "Designed a multi-agent workflow with LangGraph: question analysis, parallel retrieval, synthesis, claim verification and emergency detection",
+      "Built a hybrid RAG pipeline (dense + BM25 search, reranking) on Qdrant, with references generated from stored metadata to prevent fabricated citations",
+      "Developed the FastAPI backend and React interface: real-time agent tracking, knowledge base, history and reports exportable to PDF",
+      "Containerized the application with Docker Compose and wrote 59 backend tests",
+    ],
+    tech: [
+      "Python",
+      "FastAPI",
+      "LangGraph",
+      "LangChain",
+      "Ollama",
+      "Qdrant",
+      "PostgreSQL",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Docker",
+    ],
+    github: "https://github.com/FerdaousChelbi/medical-ai-assistant",
+    demo: "",
+  },
+  {
+    period: "2026",
     title: "EduChat AI — Intelligent Educational Chatbot",
     description:
       "AI-based chatbot that helps students understand their courses and get answers to their questions.",
